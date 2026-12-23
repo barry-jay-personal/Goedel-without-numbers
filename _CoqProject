@@ -1,0 +1,12 @@
+-Q . Goedel
+
+core.v
+halting.v
+formulas.v
+goedel1.v
+checker.v
+goedel2.v
+checks/unfold.v
+checks/size.v
+checks/shared.v
+Assumptions.v
